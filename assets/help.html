@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>LED Poker help</title>
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 44rem; margin: 0 auto; padding: 1.5rem;
+       font: 1.125rem/1.6 Arial, Helvetica, sans-serif; }
+h1, h2, h3 { line-height: 1.2; }
+h2 { margin-top: 2.2rem; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid; padding: .45rem .7rem; text-align: left;
+         vertical-align: top; }
+li { margin: .4rem 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>LED Poker help</h1>
+<nav aria-labelledby="contents">
+<h2 id="contents">On this page</h2>
+<ul>
+<li><a href="#start">Start</a></li>
+<li><a href="#how-to-play">How to play</a></li>
+<li><a href="#choose-a-game">Choose a game</a></li>
+<li><a href="#how-to-play-the-extended-games">How to play the extended games</a></li>
+<li><a href="#practice">Practice</a></li>
+<li><a href="#settings">Settings</a></li>
+<li><a href="#menus">Menus</a></li>
+<li><a href="#by-ear">Playing LED Poker by ear</a></li>
+</ul>
+</nav>
+<p>Entex's Electronic Poker of 1979, made again for blind and sighted players. You can play it entirely by ear. Sighted players get the pocket game with its blue-green cards. Both play the same game by the same rules.</p>
+<p>The extended games are five-card draw, seven-card stud and Texas hold'em with one to three computer players. The bets are tokens. No real money is ever involved.</p>
+<p>Play starts the original. To play the newer games, set Game type in the main menu to extended.</p>
+<h2 id="start">Start</h2>
+<p>On Windows, download the installer from the <a href="https://github.com/krperry/led-poker/releases/latest">latest release</a> and run it. You do not need Python or an administrator password. The installer is not signed, so Windows may warn about it. If there is no release yet, run it from the source code.</p>
+<p>To run from the source code, install <a href="https://docs.astral.sh/uv/">uv</a> and use:</p>
+<pre><code>uv run main.py</code></pre>
+<p>It speaks through JAWS, NVDA or another running screen reader, and uses Windows speech if there is none.</p>
+<p>New to the game? Open Help, then Learn the sounds. <a href="#by-ear">ACCESSIBILITY.md</a> teaches the game by ear.</p>
+<h2 id="how-to-play">How to play</h2>
+<p>This plays Entex's Electronic Poker of 1979: five-card draw against the machine, which is the dealer. Press D to deal. You see your five cards. The dealer's stay face down.</p>
+<p>Your cards have the numbers 5, 4, 3, 2, 1 from left to right, as on the machine. Press the numbers of the cards that you do not want, then Enter, which is the key GO. Press only Enter to keep all.</p>
+<p>Then come up to three bets. Press B, type a bet from 1 to 9999 and press Enter. The first bet also puts in an ante of 1. After your first bet two cards of the dealer open, and after the second bet one more. After the third, the better hand wins.</p>
+<p>The dealer may fold, match your bet, or double it. If he doubles, you must match him: press B, then Enter. If you bet less, you lose, even with the better hand. He may be bluffing!</p>
+<p>A is the key CALL. It ends the hand: the cards are compared for what is in the pot. If you owe the dealer a match, it is a fold. Before the first bet it costs nothing.</p>
+<p>If two hands are equal, the suits decide: spades, hearts, diamonds, clubs, from the highest to the lowest. T tells what you have won or lost. Over 100,000 the machine goes back to zero.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">D</th><td>Deal</td></tr>
+<tr><th scope="row">1 to 5</th><td>Choose a card to change, or keep it after all</td></tr>
+<tr><th scope="row">Enter</th><td>Go. It ends a draw or a bet.</td></tr>
+<tr><th scope="row">B</th><td>Bet, then type a number</td></tr>
+<tr><th scope="row">0 to 9</th><td>The bet</td></tr>
+<tr><th scope="row">Delete</th><td>Clear entry</td></tr>
+<tr><th scope="row">A</th><td>Call: end the hand</td></tr>
+<tr><th scope="row">X</th><td>All clear: back to zero</td></tr>
+<tr><th scope="row">T</th><td>Total: what you have won or lost</td></tr>
+<tr><th scope="row">C</th><td>Your cards</td></tr>
+<tr><th scope="row">V</th><td>What your hand is worth</td></tr>
+<tr><th scope="row">U</th><td>The dealer's open cards</td></tr>
+<tr><th scope="row">S</th><td>The bets</td></tr></tbody></table>
+<p>These keys work in every game:</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">R</th><td>What happened last</td></tr>
+<tr><th scope="row">Backspace</th><td>The last message again</td></tr>
+<tr><th scope="row">F1</th><td>What to do now. Press it again for the full help page.</td></tr>
+<tr><th scope="row">Escape</th><td>Stop the game and open the game menu</td></tr></tbody></table>
+<p>The question keys never change the game. The mouse can press the keys and cards in the picture, but is never needed.</p>
+<h2 id="choose-a-game">Choose a game</h2>
+<p>The main menu has Play, Game type, the game, Options, High scores, Settings and Help. The game remembers what you chose, also the next time you start it.</p>
+<p>Game type is original or extended.</p>
+<h3 id="the-original-game">The original game</h3>
+<p>Options:</p>
+<ul><li><strong>Computer speed:</strong> slow; regular; fast. At first regular. How long the computer waits before it acts.</li></ul>
+<h3 id="the-extended-games">The extended games</h3>
+<ul><li><strong>Five-card draw:</strong> everyone may change cards once</li>
+<li><strong>Seven-card stud:</strong> four of your seven cards are open</li>
+<li><strong>Texas hold'em:</strong> two cards of your own and five for all</li></ul>
+<p>Options:</p>
+<ul><li><strong>Opponents:</strong> 1; 2; 3. At first 1. How many computer players sit at the table.</li>
+<li><strong>Computer players:</strong> easy; regular; hard. At first regular. How well they play.</li>
+<li><strong>Computer speed:</strong> slow; regular; fast. At first regular. How long the computer waits before it acts.</li>
+<li><strong>Practice:</strong> Which hand wins; Name the hand.</li></ul>
+<h2 id="how-to-play-the-extended-games">How to play the extended games</h2>
+<h3 id="five-card-draw">Five-card draw</h3>
+<p>Everyone puts in 1 token and gets five cards. There is a round of betting, starting left of the button. Then each player may change any number of cards once. After a second round of betting the best hand wins.</p>
+<p>Space marks a card that you want to change, and D changes them. To keep all five, mark none and press D.</p>
+<p>Bets have fixed sizes: 2 tokens, and 4 in the later rounds. After a bet there can be three raises. Everyone starts with 100 tokens. If you cannot pay a call in full, you call with what you have and play for that part of the pot.</p>
+<p>From high to low: straight flush, four of a kind, full house, flush, straight, three of a kind, two pairs, pair, high card. If two are the same, the higher cards win. Suits never count, so a pot can be shared.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">C</th><td>Check or call</td></tr>
+<tr><th scope="row">B</th><td>Bet or raise</td></tr>
+<tr><th scope="row">F</th><td>Fold</td></tr>
+<tr><th scope="row">Left and Right Arrow</th><td>Go through your cards</td></tr>
+<tr><th scope="row">H</th><td>Your cards</td></tr>
+<tr><th scope="row">V</th><td>What your hand is worth now</td></tr>
+<tr><th scope="row">T</th><td>The table: open cards, and who is still in</td></tr>
+<tr><th scope="row">S</th><td>Tokens and the pot</td></tr>
+<tr><th scope="row">L</th><td>What you can do now</td></tr>
+<tr><th scope="row">Enter</th><td>The next hand</td></tr>
+<tr><th scope="row">Space</th><td>Mark a card to change it</td></tr>
+<tr><th scope="row">D</th><td>Change the marked cards</td></tr></tbody></table>
+<h3 id="seven-card-stud">Seven-card stud</h3>
+<p>Everyone puts in 1 token and gets two cards face down and one face up. Then three more cards come face up, and a last one face down. There is betting after each. The best five of your seven cards count.</p>
+<p>The lowest open card must bring in 1 token. If two are equal, the suit decides, from the lowest: clubs, diamonds, hearts, spades. The others call it, or raise to 2. From then on the best open cards speak first. From fifth street on, bets are 4.</p>
+<p>Bets have fixed sizes: 2 tokens, and 4 in the later rounds. After a bet there can be three raises. Everyone starts with 100 tokens. If you cannot pay a call in full, you call with what you have and play for that part of the pot.</p>
+<p>T tells the open cards of all players. They tell you what others may have, and which cards you can no longer get.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">C</th><td>Check or call</td></tr>
+<tr><th scope="row">B</th><td>Bet or raise</td></tr>
+<tr><th scope="row">F</th><td>Fold</td></tr>
+<tr><th scope="row">Left and Right Arrow</th><td>Go through your cards</td></tr>
+<tr><th scope="row">H</th><td>Your cards</td></tr>
+<tr><th scope="row">V</th><td>What your hand is worth now</td></tr>
+<tr><th scope="row">T</th><td>The table: open cards, and who is still in</td></tr>
+<tr><th scope="row">S</th><td>Tokens and the pot</td></tr>
+<tr><th scope="row">L</th><td>What you can do now</td></tr>
+<tr><th scope="row">Enter</th><td>The next hand</td></tr></tbody></table>
+<h3 id="texas-hold-em">Texas hold'em</h3>
+<p>Everyone gets two cards. Five cards come open on the table for all: three at once, the flop, then the turn, then the river. The best five of your two and those five count.</p>
+<p>Left of the button the first player puts in a small blind of 1, and the next a big blind of 2. With two players, the button has the small blind. There is betting before the flop and after each step. From the turn on, bets are 4.</p>
+<p>Bets have fixed sizes: 2 tokens, and 4 in the later rounds. After a bet there can be three raises. Everyone starts with 100 tokens. If you cannot pay a call in full, you call with what you have and play for that part of the pot.</p>
+<p>The keys are the same as above.</p>
+<h3 id="hand-ranking-drills">Hand ranking drills</h3>
+<p>Which hand wins: you hear two hands of the same kind and press 1 or 2, or 3 if they are equal. Then you hear what they are worth.</p>
+<p>Name the hand: you hear five cards and press a number. 1 high card, 2 a pair, 3 two pairs, 4 three of a kind, 5 a straight, 6 a flush, 7 a full house, 8 four of a kind, 9 a straight flush.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">Number keys</th><td>Your answer</td></tr>
+<tr><th scope="row">C</th><td>The cards again</td></tr></tbody></table>
+<h2 id="practice">Practice</h2>
+<p>Practice is in Options, when Game type is extended.</p>
+<ul><li><strong>Which hand wins:</strong> ten pairs of hands to compare</li>
+<li><strong>Name the hand:</strong> ten hands to name</li></ul>
+<h2 id="settings">Settings</h2>
+<p>The game remembers your choices and high scores in <code>%APPDATA%\LED Poker</code>.</p>
+<ul><li>Sounds for blind players: on or off. When off, a game has only the game sounds and no speech. Then it plays like the handheld.</li>
+<li>Game sounds: on or off. These are all the other sounds in a game.</li>
+<li>Announcements: full, short or off</li>
+<li>Speakers: stereo or mono</li>
+<li>Volumes: a master volume and one for each kind of sound. Each can be turned off.</li>
+<li>Display: brightness, high contrast, full screen. The window can be any size.</li>
+<li>Opening announcement: on, off, or play it now</li>
+<li>Try the sound device again: if it did not open at the start</li>
+<li>Restore the default settings: asks first</li></ul>
+<p>Settings change what you hear and see. They never make the game easier. Your screen reader sets the volume of the speech.</p>
+<h2 id="menus">Menus</h2>
+<p>Use Up and Down Arrow or Tab, then Enter or Right Arrow. Left Arrow or Escape goes back. The mouse also works. Leaving the window stops the game.</p>
+<h2 id="by-ear">Playing LED Poker by ear</h2>
+<p>You need no sight, no stereo and no fast speech to play. The sounds and the picture show the same game at the same moment. Neither tells more than the other, and playing by ear is not an easier game.</p>
+<h3 id="the-first-game-by-ear">The first game by ear</h3>
+<ol><li>Choose Play and press D. You hear your five cards with their numbers, from 5 to 1.</li>
+<li>Press the numbers of the cards you do not want. Press Enter, and you hear the new ones. V tells what your hand is worth.</li>
+<li>Press B, type 5 and press Enter. The dealer matches, doubles or folds, and opens two cards.</li>
+<li>If he doubles, press B and Enter to match him, or A to give up.</li>
+<li>After the third bet both hands are read out, and you hear who won.</li></ol>
+<p>F1 tells you what to do at any time.</p>
+<h3 id="the-sounds">The sounds</h3>
+<p>Learn the sounds, in Help, plays each of them. Sound quiz tests you.</p>
+<table><thead><tr><th scope="col">What it is</th><th scope="col">What you hear</th></tr></thead><tbody><tr><th scope="row">Shuffle and deal</th><td>A quick row of flicks</td></tr>
+<tr><th scope="row">Your new cards</th><td>One soft flick</td></tr>
+<tr><th scope="row">The dealer's new cards</th><td>Two low beeps</td></tr>
+<tr><th scope="row">Bet</th><td>Two rising beeps</td></tr>
+<tr><th scope="row">Match or call</th><td>Two equal beeps</td></tr>
+<tr><th scope="row">Double or raise</th><td>Three rising beeps</td></tr>
+<tr><th scope="row">Fold</th><td>Two falling beeps</td></tr>
+<tr><th scope="row">Check</th><td>Two knocks</td></tr>
+<tr><th scope="row">The cards are shown</th><td>Two bells</td></tr>
+<tr><th scope="row">You win</th><td>Six rising notes</td></tr>
+<tr><th scope="row">You lose</th><td>Four falling notes</td></tr>
+<tr><th scope="row">A shared pot</th><td>Three equal notes</td></tr>
+<tr><th scope="row">This cannot be done</th><td>Two soft notes, the last one lower</td></tr></tbody></table>
+<h3 id="one-ear-or-one-speaker">One ear or one speaker</h3>
+<p>Nothing depends on a side, so mono and stereo tell you the same.</p>
+<h3 id="braille-and-tactile-displays">Braille and tactile displays</h3>
+<p>Everything that is spoken goes through your screen reader, which can also show it in braille. The question keys give the whole state of the game in words, so a one-line display is enough. No key ever has to be held down. This has not been tried with a Monarch or any other device.</p>
+<h3 id="speech">Speech</h3>
+<p>The game speaks through JAWS, NVDA or another running screen reader, or else Windows speech. Settings, then Announcements, has full, short and off. Off keeps what you must act on. Backspace says the last message again, and R tells what happened before it.</p>
+<h3 id="if-something-is-wrong">If something is wrong</h3>
+<ul><li><strong>No sounds:</strong> open Settings and choose Try the sound device again. Then look at Sounds for blind players, Game sounds and the master volume.</li>
+<li><strong>No speech:</strong> make sure your screen reader is running, and that Sounds for blind players is on.</li>
+<li><strong>One sound hides another:</strong> turn that kind of sound down under Settings, then Volumes.</li>
+<li><strong>Lost in a game:</strong> press Escape. Everything stops, and stays stopped until you go on.</li></ul>
+<h3 id="what-has-not-been-tested">What has not been tested</h3>
+<p>The automatic tests check that sounds and words match the game. When this was written, no blind person had tested version 1.0.0. Nor had it been tried with each screen reader or a braille display, or by a person judging whether the sounds are pleasant and easy to tell apart. Please report what you find at <a href="https://github.com/krperry/led-poker/issues">the project's issues page</a>.</p>
+</main>
+</body>
+</html>

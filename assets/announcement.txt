@@ -1,0 +1,5 @@
+Welcome to LED Poker! The pocket dealer of nineteen seventy-nine is back.
+Change your cards, make your bet, and watch him turn over his hand. If he
+doubles, you must match. Is he bluffing?
+
+Bet, or call?
