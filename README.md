@@ -216,6 +216,87 @@ Practice is in Options, when Game type is extended.
 - **Which hand wins:** ten pairs of hands to compare
 - **Name the hand:** ten hands to name
 
+## Game controller
+
+A game controller works as soon as you connect it. You never need one. The
+names are those of an Xbox controller. On a PlayStation controller, A is
+Cross, B is Circle, X is Square and Y is Triangle.
+
+### The original poker
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick, left and right | Choose a character to type. A types it. Choose a card to change, or keep it after all. The bet. |
+| A | Type the character that you chose. If you chose none: Go. It ends a draw or a bet. |
+| Right trigger | Go. It ends a draw or a bet. |
+| B | Call: end the hand. |
+| X | Your cards. |
+| Y | What your hand is worth. |
+| Left bumper | Deal. |
+| Right bumper | Bet, then type a number. |
+| Left trigger | The dealer's open cards. |
+| Right stick, up and down | Choose one of these, and press the stick to do it: Clear entry; All clear: back to zero; Total: what you have won or lost; The bets. |
+
+### Five-card draw
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick, left and right | Go through your cards. |
+| A | The next hand. |
+| B | Fold. |
+| X | Mark a card to change it. |
+| Y | Change the marked cards. |
+| Left bumper | Check or call. |
+| Right bumper | Bet or raise. |
+| Left trigger | Your cards. |
+| Right trigger | What your hand is worth now. |
+| Right stick, up and down | Choose one of these, and press the stick to do it: The table: open cards, and who is still in; Tokens and the pot; What you can do now. |
+
+### Seven-card stud, Texas hold'em
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick, left and right | Go through your cards. |
+| A | The next hand. |
+| B | Fold. |
+| X | Your cards. |
+| Y | What you can do now. |
+| Left bumper | Check or call. |
+| Right bumper | Bet or raise. |
+| Left trigger | The table: open cards, and who is still in. |
+| Right trigger | What your hand is worth now. |
+| Right stick, up and down | Choose one of these, and press the stick to do it: Tokens and the pot. |
+
+### Hand ranking drills
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick, left and right | Choose a character to type. A types it. Your answer. |
+| A | Type the character that you chose. If you chose none: Go on after the last hand. |
+| X | The cards again. |
+
+### In every game
+
+| Control | What it does |
+| --- | --- |
+| Start | Stop the game and open the game menu, or go on. |
+| Back | What to do now. Press it again for the full help page. |
+| Press the left stick | The last message again. |
+
+### In the menus
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick | Up and down choose a line. Hold it to go on. Left goes back. |
+| A | Choose the line. |
+| B | Go back. |
+| X | The last message again. |
+| Left and right bumper | The first and the last line. |
+| Back | Help. |
+
+The controller vibrates with what happens in the game, if it can. Controller
+vibration, in Settings, turns that on or off for all LED games.
+
 ## Settings
 
 The game remembers your choices and high scores in `%APPDATA%\LED Poker`.
@@ -279,6 +360,8 @@ on Linux and macOS, but that has not been tried.
 - `handheld.py`: its keys, words and sounds
 - `game.py`: draw, stud and hold'em: betting, pots and the computer's players
 - `tables.py`: their keys, words and sounds, and the drills
+- `gamepad.py` and `gamepad_keys.py`: game controllers, the same in all LED
+  games
 - `main.py`: the menus, options and high scores
 - `cards.py`: cards: the deck, their names and how they look
 - `cardplay.py`: a hand to walk through, shared by the card games
